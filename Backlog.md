@@ -4,6 +4,7 @@ Feature tracking for this fork (issues are turned off on forks). Tick a box when
 
 - [ ] **Photos with Panoramax.** Upload public photos (for example of stations) with the user's OSM login, and show nearby photos on the map.
 - [ ] **OSM public GPS traces as a map overlay.** Check first that a usable tile source exists (`gps.tile.openstreetmap.org` is unverified).
+- [ ] **"My OpenStreetMap uploads" should show only traces made with this app.** Today it lists all of the user's OSM traces, also from other apps. Filter by label (OSM tag): every upload from this app already has the tags `skiing` and `openskimap`, and OSM returns the tags in the list, so older uploads from this app are covered. Traces made before the tags (if any) would be hidden. Maybe add a switch "Show all my traces".
 - [ ] **Click a run to highlight it and show its slope chart.**
 - [ ] **Show planned trips on the map**, and import trip plans.
 - [ ] **Show who made a trace** (name and credit) when it is opened from a link.
