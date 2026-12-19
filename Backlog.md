@@ -2,9 +2,15 @@ Feature tracking for this fork (issues are turned off on forks). Tick a box when
 
 ## Ideas, not started
 
-- [ ] **Photos with Panoramax.** Upload public photos (for example of stations) with the user's OSM login, and show nearby photos on the map.
+- [ ] **Photos on stations or free on the map** (to show how places really look). Needs a free place to keep them. Findings so far:
+  - A GitHub repo is not a good store for photos from users (size limits, and photos from many people).
+  - [Panoramax](https://wiki.openstreetmap.org/wiki/Panoramax) is the open option that fits: free software, photos are open licensed (CC BY-SA on some instances), upload with an OSM login, and a map layer for nearby photos. But I found no public instance that anyone can upload to for free, outside France and a few countries, and the Baba app was suspended in May 2026. Needs a test upload to a real instance before building.
+  - Not checked yet: Wikimedia Commons (free, geotagged photos, but with a scope rule) and a Netlify Blobs store of our own.
 - [ ] **OSM public GPS traces as a map overlay.** Check first that a usable tile source exists (`gps.tile.openstreetmap.org` is unverified).
 - [ ] **"My OpenStreetMap uploads" should show only traces made with this app.** Today it lists all of the user's OSM traces, also from other apps. Filter by label (OSM tag): every upload from this app already has the tags `skiing` and `openskimap`, and OSM returns the tags in the list, so older uploads from this app are covered. Traces made before the tags (if any) would be hidden. Maybe add a switch "Show all my traces".
+- [ ] **"Navigate" button to the resort entry** (main cable car, or the ski-in / ski-out point): opens Google Maps or Waze with the car or walking route. Possible with no new data: the lift stations are already in the run and lift data. Google Maps takes a link like `https://www.google.com/maps/dir/?api=1&destination=<lat>,<lng>&travelmode=driving` (or `walking`). Waze takes `https://waze.com/ul?ll=<lat>,<lng>&navigate=yes` and has no walking mode. Not tested yet. Needs a choice of which stations count as an entry.
+- [ ] **Ski pass kiosks on the map** (where people can get a skipass). Checked the OpenStreetMap data (tag `shop=ticket`): around Špindlerův Mlýn there are only 3 points, and none is clearly a ski pass office (one is a snowtubing counter). So it is technically easy but the data is missing. Options: add the real ticket offices to OSM, which helps everyone, or keep a small list of our own in the repo. Needs the real locations, I will not guess them.
+- [ ] **Improve the look of what we added:** the publish dialog, the "My OpenStreetMap uploads" list, the track rows in the layers modal (many small icon buttons), the recording controls and the share-link box. Needs a list of what looks wrong, ideally with screenshots from the phone.
 - [ ] **Click a run to highlight it and show its slope chart.**
 - [ ] **Show planned trips on the map**, and import trip plans.
 - [ ] **Show who made a trace** (name and credit) when it is opened from a link.
